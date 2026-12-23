@@ -1353,11 +1353,11 @@ wheels = [
 
 [[package]]
 name = "slack-sdk"
-version = "3.51.0"
+version = "3.53.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/1f/a8/bacb6da1f3e05387cc90ce76f0f45c7274553c890757cc6f8584aa121586/slack_sdk-3.51.0.tar.gz", hash = "sha256:6c63e6e00ef08df3afcf5b64f092a3311d83bd3d64d1bb8f13e4dfe6c515a7b9", size = 298071, upload-time = "2026-12-11T04:55:49.377Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d8/53/78e1ef1c7597c179027795b65b76c6d3148c5d5646e91ebab4856401c9ba/slack_sdk-3.53.0.tar.gz", hash = "sha256:ff29e1276e021bf28450269b8035561e9004f2cee4a219c2a3d0ba0fd5744259", size = 327315, upload-time = "2026-12-18T02:51:29.501Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c9/92/b71098893e6751231de9c6ea312135987be6d0d3d67a88247ece69c7f509/slack_sdk-3.51.0-py3-none-any.whl", hash = "sha256:f40ce872d64d13dfa260b12f9cd0f762ad90504f358ed4acab6f61683f9ab5b5", size = 356453, upload-time = "2026-12-11T04:55:47.378Z" },
+    { url = "https://files.pythonhosted.org/packages/05/fa/d412571f52570f02d97df0b9be2c1970d822d765d6d731a0361e0fcb683b/slack_sdk-3.53.0-py3-none-any.whl", hash = "sha256:6f888678c026d06872d583b3b3cfc9f069b4431fbca1e97f953f50fd6d7ae6bb", size = 385786, upload-time = "2026-12-18T02:51:27.866Z" },
 ]
 
 [[package]]
